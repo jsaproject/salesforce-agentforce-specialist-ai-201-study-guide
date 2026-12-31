@@ -160,7 +160,7 @@ Option B is correct because Agentforce guardrails are explicit instructions and 
 
 - **Full online study guide & flashcards:** [AI-201 Study Guide on PassIT](https://passitstudy.com/en/guides/salesforce_agentforce/)
 - **5 more explained exam questions:** [AI-201 Free Exam Questions](https://passitstudy.com/en/certifications/salesforce_agentforce/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AI-201 mock exam](https://passitstudy.com/en/demo/salesforce_agentforce/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AI-201 practice exam](https://passitstudy.com/en/exam/salesforce_agentforce/)
 - **Complete bank (2,627 explained questions, 120 flashcards, 58 cheat-sheet cards, 6 guide chapters, €2.99 one-time, no subscription):** [AI-201 Certification Pack](https://passitstudy.com/en/certifications/salesforce_agentforce/)
 
 ## Disclaimer
